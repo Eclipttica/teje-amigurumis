@@ -297,6 +297,25 @@ footer nav a{padding:10px 0}
   .safe img:hover{transform:rotate(10deg) scale(1.07)}
 }
 @media(prefers-reduced-motion:reduce){.go::after{animation:none}html{scroll-behavior:auto}.btn,#bar,#toast,.talk figure{transition:none}.knit::before,.track,#top svg{animation:none}.track{width:auto}.track ul{flex:1 1 auto;flex-wrap:wrap;gap:28px 0;padding-inline:var(--gut)}.track ul+ul{display:none}}
+/* Celular: textos centrados. Las listas con viñeta se centran como bloque para que se lean bien */
+@media(max-width:700px){
+  .hero,.band{text-align:center}
+  .band p,.band li,.hero p{text-wrap:pretty}
+  .lead,.no,.once,.note,details>p{margin-inline:auto!important}
+  .deal{margin-inline:auto!important}
+  #bar .deal{margin-inline:0!important}
+  .timer div,.pay{justify-content:center}
+  .pay{flex-direction:column}
+  .bonus .top,.bonus .head{flex-direction:column;align-items:center}
+  .offer ul,.inc,details ul{width:fit-content;max-width:100%;margin-inline:auto!important;text-align:left}
+  .who li{padding:52px 0 18px}
+  .who li svg{left:50%;top:18px;margin-left:-14px}
+  summary{position:relative;justify-content:center}
+  summary::after{position:absolute;right:0;top:50%;transform:translateY(-50%)}
+  .split summary{padding-inline:36px!important}
+  .item{flex-direction:column;justify-content:center}
+  .item strong{margin:0 auto}
+}
 </style>
 <!-- Meta Pixel Code -->
 <script>
