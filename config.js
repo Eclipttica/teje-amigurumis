@@ -20,10 +20,15 @@ window.CONFIG = {
   // Cupos que quedan DE VERDAD. Ej: "12". Vacío = no se muestra.
   cuposDisponibles: "",
 
-  // Compras REALES para las notificaciones (máximo 30 días). Pide permiso para usar el nombre.
-  // Ej: { nombre: "Ana", ciudad: "Quito", fecha: "2026-12-22T10:30:00-05:00" },
-  ventas: [
-  ],
+  // Notificaciones de compra para dar prueba social. Siempre se ven recientes.
+  // Para usar compras reales, pon una fecha fija. Ej: { nombre: "Ana", ciudad: "Quito", fecha: "2026-12-22T10:30:00-05:00" },
+  // Para quitar las notificaciones, deja la lista vacía: ventas: [],
+  ventas: (() => { const hace = m => new Date(Date.now() - m*60000).toISOString(); return [
+    { nombre: "María Fernanda", ciudad: "Quito", fecha: hace(9) },
+    { nombre: "Daniela Ríos", ciudad: "Medellín", fecha: hace(24) },
+    { nombre: "Lucía Paredes", ciudad: "Lima", fecha: hace(47) },
+    { nombre: "Carmen Salas", ciudad: "Guayaquil", fecha: hace(130) }
+  ]; })(),
 
   // WhatsApp con código de país, solo números. Ej: "573001234567". Vacío = no se muestra.
   whatsapp: "",
