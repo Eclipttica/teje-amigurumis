@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Taller de amigurumis | Punto &amp; Encanto</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M20 27q6 4 11 1' fill='none' stroke='%23d81e63' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='15' cy='15' r='14' fill='%23d81e63'/%3E%3Cg fill='none' stroke='%23fff' stroke-width='2.2' stroke-linecap='round'%3E%3Cpath d='M4 11Q14 9 21 26'/%3E%3Cpath d='M8 5Q21 8 26 21'/%3E%3Cpath d='M4 20Q13 19 26 8'/%3E%3C/g%3E%3C/svg%3E">
+<meta name="description" content="Aprende a tejer amigurumis desde cero con clases online paso a paso. 8 bonos, acceso de por vida y garantía de 7 días.">
+<meta property="og:title" content="Teje tu primer amigurumi desde cero">
+<meta property="og:description" content="Taller online paso a paso, con 8 bonos, acceso de por vida y garantía de 7 días.">
+<meta property="og:image" content="https://teje-amigurumis.vercel.app/assets/og-punto-encanto.jpg">
+<meta property="og:url" content="https://teje-amigurumis.vercel.app/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#2a1245">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Gabarito:wght@700;800;900&display=swap">
+<link rel="preload" as="image" href="assets/testimonio2.jpg">
+<style>
+:root{color-scheme:light;--lila:#dfcdfa;--ciruela:#3b1d5e;--noche:#2a1245;--fucsia:#cf1f6b;--agua:#a4ecdc;--rosa:#ffe0ea;--white:#fff;
+  --gut:max(5vw,18px);--big:'Gabarito','Arial Black',sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:56px}
+body{margin:0;background:#fff;color:var(--ciruela);font:17px/1.55 'Figtree',system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,p,ul{margin:0}
+ul{padding:0;list-style:none}
+h1,h2,h3{font-family:var(--big);line-height:1.02;text-wrap:balance}
+h1{font-size:clamp(44px,6.4vw,92px);font-weight:900;letter-spacing:-.025em}
+h2{font-size:clamp(34px,4.6vw,62px);font-weight:900;letter-spacing:-.02em}
+h3{font-size:23px;font-weight:800;line-height:1.15}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ciruela);outline-offset:3px;border-radius:6px}
+[hidden]{display:none!important}
+.band{padding:clamp(56px,7vw,104px) var(--gut)}
+.in{max-width:1240px;margin-inline:auto}
+.lead{font-size:clamp(18px,1.5vw,21px);max-width:54ch;margin-top:18px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:64px;padding:14px 34px;border-radius:18px;background:var(--fucsia);color:#fff;
+  font:800 clamp(20px,1.7vw,23px)/1.15 var(--big);text-align:center;text-decoration:none;box-shadow:0 6px 0 var(--sombra,#8a0f45);transition:transform .12s,box-shadow .12s}
+.btn:hover{transform:translateY(2px);box-shadow:0 4px 0 var(--sombra,#8a0f45)}
+.btn:active{transform:translateY(6px);box-shadow:none}
+/* Sobre fondo oscuro el botón va en turquesa para que resalte */
+.offer .btn,#bar .btn{--sombra:#4aa896;background:var(--agua);color:var(--noche)}
+
+/* Precio */
+.price{display:flex;align-items:flex-start;font-family:var(--big);font-weight:900;line-height:.76;letter-spacing:-.05em}
+.price small{font-size:.42em;line-height:.9;letter-spacing:0;margin-right:.06em}
+.price i{font:700 max(.13em,16px)/1 var(--big);letter-spacing:0;align-self:flex-end;margin-left:.6em}
+/* Precio con etiqueta: el tamaño de todo sale del font-size de .deal */
+.deal{display:flex;width:max-content;max-width:100%;font-size:150px}
+.deal>*{flex:none}
+.deal .price i{position:absolute;opacity:0}
+.side{display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;margin-left:-.05em;position:relative}
+.side b{font:800 max(.15em,18px)/.8 var(--big);margin:auto 0 0 .8em}
+/* Centavos: van bajo la etiqueta para que el número grande siga gigante */
+.cent{display:flex;align-items:flex-end;margin-top:auto}
+.cent span{font:900 .4em/.76 var(--big);letter-spacing:-.03em}
+.cent b{margin:0 0 0 .5em}
+.was{background:#fff;color:var(--ciruela);border-radius:.4em;padding:.32em .55em .36em;font:800 max(.125em,17px)/1 var(--big);transform:rotate(5deg);margin-top:-.5em;box-shadow:.18em .18em 0 var(--fucsia)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.was s{display:block;position:relative;text-decoration:none;font-weight:900;font-size:1.65em;letter-spacing:-.02em;white-space:nowrap;margin-top:.08em}
+.was s::after{content:"";position:absolute;left:-5%;right:-5%;top:46%;height:.13em;border-radius:9px;background:var(--fucsia);transform:rotate(-9deg)}
+
+
+/* Portada */
+.hero{background:var(--lila);display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);min-height:min(820px,calc(100vh - 100px))}
+.hero>div:first-child{padding:clamp(24px,3vw,40px) clamp(24px,4vw,72px) clamp(36px,4vw,56px) max(var(--gut),calc((100vw - 1240px)/2));display:flex;flex-direction:column}
+.logo{font:900 25px/1 var(--big);letter-spacing:-.01em}
+.hero h1{margin-top:auto;padding-top:36px}
+.buy{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-block:52px auto}
+.buy .deal{flex:none;font-size:clamp(92px,10.6vw,160px)}
+.act{text-align:center}
+.act .btn{padding-inline:clamp(16px,2vw,32px)}
+.act p{margin-top:14px;font-weight:600;font-size:15px;line-height:1.35}
+.hero .vid{align-self:center;justify-self:center;width:min(100% - 40px,390px);margin-block:36px;box-shadow:18px 18px 0 var(--ciruela)}
+
+/* Videos */
+.vid{position:relative;aspect-ratio:9/16;border-radius:32px;overflow:hidden;background:var(--ciruela)}
+.vid video{display:block;width:100%;height:100%;object-fit:cover}
+/* En pantalla completa se ve el video entero, sin recortar */
+.vid video:fullscreen{object-fit:contain;background:#000;transform:none!important}
+.vid video:-webkit-full-screen{object-fit:contain;background:#000;transform:none!important}
+.vid button{position:absolute;inset:0;width:100%;border:0;padding:0 0 22px;background:linear-gradient(#2a124500 62%,#2a1245cc);color:#fff;cursor:pointer;display:flex;align-items:flex-end;justify-content:center;gap:12px;font:800 19px/1.2 var(--big)}
+.vid button::before{content:"";width:54px;height:54px;flex:none;border-radius:50%;background:var(--fucsia) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='white'%3E%3Cpath d='M9 6.5v11a1 1 0 0 0 1.5.8l8.5-5.5a1 1 0 0 0 0-1.6L10.5 5.7A1 1 0 0 0 9 6.5z'/%3E%3C/svg%3E") center/32px no-repeat}
+.vid button span{min-height:54px;display:flex;align-items:center}
+.vid button:focus-visible{outline:4px solid #fff;outline-offset:-8px;border-radius:32px}
+.vid.on button{display:none}
+.talk{background:var(--rosa)}
+.talk .row{display:grid;grid-template-columns:repeat(3,minmax(0,350px));justify-content:space-between;gap:28px;margin-top:44px}
+.talk figure{margin:0}
+.talk figcaption{font:800 22px/1.2 var(--big);margin-top:16px}
+
+/* Franja tejida */
+.knit{height:44px;overflow:hidden}
+.knit::before{content:"";display:block;height:100%;width:calc(100% + 260px);animation:knit 9s linear infinite;background:var(--fucsia) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='26' height='22'%3E%3Cg fill='%23ec5a97'%3E%3Cpath d='M1 1c6 1 11 6 12 15v5C6 19 1 13 1 1z'/%3E%3Cpath d='M25 1c-6 1-11 6-12 15v5c7-2 12-8 12-20z' fill='%23e2437f'/%3E%3C/g%3E%3C/svg%3E")}
+
+@keyframes knit{to{transform:translateX(-260px)}}
+
+/* Cifras en carrusel */
+.nums{background:var(--ciruela);color:#fff;padding-block:clamp(36px,4vw,56px);overflow:hidden}
+.track{display:flex;width:max-content;animation:run 38s linear infinite}
+.nums:hover .track{animation-play-state:paused}
+@keyframes run{to{transform:translateX(-50%)}}
+.nums ul{display:flex;flex:none}
+.nums li{flex:none;padding-right:clamp(56px,8vw,130px)}
+.nums b{display:block;font:900 clamp(56px,7vw,100px)/.9 var(--big);color:var(--agua);letter-spacing:-.03em}
+.nums span{display:block;margin-top:10px;font-weight:600}
+
+/* Piezas */
+.pieces{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:44px}
+.pieces figure{margin:0}
+.pieces img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:32px}
+.pieces figcaption{font:800 21px/1.2 var(--big);margin-top:14px}
+.more{margin-top:32px;font-size:19px;max-width:70ch}
+
+/* Temario */
+.plan{background:var(--agua)}
+.split{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,96px);align-items:start}
+details{border-top:2px solid var(--ciruela)}
+details:last-of-type{border-bottom:2px solid var(--ciruela)}
+summary{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:20px 0;min-height:44px;cursor:pointer;list-style:none;font:800 clamp(20px,1.9vw,25px)/1.15 var(--big)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:34px;line-height:.7;flex:none}
+details[open] summary::after{content:"–"}
+details>p,details>ul{padding-bottom:22px;max-width:62ch}
+details>p+ul{margin-top:-10px}
+details li{padding-left:22px;position:relative;margin-top:5px}
+details li::before{content:"";position:absolute;left:2px;top:.55em;width:9px;height:9px;border-radius:50%;background:var(--fucsia)}
+
+/* Bonos */
+.bonus{background:var(--lila)}
+.bonus .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px}
+.bonus ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 32px;margin-top:48px}
+.bonus li{border-top:5px dotted var(--ciruela);padding-top:18px}
+.bonus li p{margin-top:8px;font-size:16px}
+
+/* Para quien */
+.who .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,88px);align-items:center}
+.who img{width:100%;border-radius:32px}
+.who ul{margin-top:28px}
+.who li{padding:15px 0 15px 42px;position:relative;font-size:18px;border-bottom:1px solid #ddd0ec}
+.who svg{position:absolute;left:0;top:16px;width:26px;height:26px}
+.who .no{margin-top:26px;font-size:16px}
+
+/* Oferta */
+.offer{background:var(--ciruela);color:#fff}
+.offer .in{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(32px,5vw,80px);align-items:center}
+.offer .box{border-radius:32px;width:100%}
+.offer .note{font-size:14px;margin-top:10px;color:#dccbf5}
+.offer .deal{color:var(--agua);font-size:clamp(170px,21vw,312px);margin:48px 0 30px -.03em}
+.offer .once{font:800 24px/1.2 var(--big)}
+.offer ul{margin:22px 0 32px;columns:2;column-gap:32px}
+.offer li{break-inside:avoid;padding:6px 0 6px 30px;position:relative}
+.offer li svg{position:absolute;left:0;top:9px;width:20px;height:20px}
+.offer .btn{width:100%;min-height:76px;font-size:clamp(22px,2.2vw,28px)}
+.offer :focus-visible{outline-color:#fff}
+.pay{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;margin-top:22px;font-size:15px}
+.pay img{width:210px;height:52px;object-fit:cover;object-position:50% 38%}
+/* Contador */
+.timer{margin:0 0 26px}
+.timer p{font-weight:700;font-size:17px;margin-bottom:10px}
+.timer div{display:flex;gap:10px}
+.timer span{width:84px;padding:12px 4px 10px;border-radius:18px;background:#fff;color:var(--ciruela);text-align:center;font-size:14px;font-weight:600;line-height:1.2}
+.timer b{display:block;font:900 40px/1 var(--big);font-variant-numeric:tabular-nums;margin-bottom:3px}
+.timer span:last-child{background:var(--fucsia);color:#fff}
+.end .timer{margin:34px 0 0}
+
+/* Garantia */
+.safe .in{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center;max-width:1040px}
+.safe img{width:clamp(180px,22vw,280px)}
+
+.faq{background:#f6f0fe}
+.end{background:var(--lila)}
+.end .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,500px);gap:clamp(36px,6vw,96px);align-items:center}
+.end .deal{font-size:clamp(130px,13vw,190px);margin:56px 0 0}
+.end .inc{margin-top:36px;font-weight:600}
+.end .inc li{padding:6px 0 6px 34px;position:relative}
+.end .inc svg{position:absolute;left:0;top:9px;width:21px;height:21px}
+
+/* Checkout */
+.pay-card{background:#fff;border-radius:32px;padding:clamp(20px,2.6vw,34px);box-shadow:16px 16px 0 var(--ciruela)}
+.foto{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:50% 24%;border-radius:20px}
+.item{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;margin:20px 0}
+/* Botón que lleva a Hotmart */
+.pay-card .go{width:100%;min-height:84px;gap:16px;font-size:clamp(23px,2.2vw,28px)}
+.go::after{content:"";flex:none;width:42px;height:42px;border-radius:50%;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23cf1f6b' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center/24px no-repeat;animation:ir 1.6s ease-in-out infinite}
+@keyframes ir{50%{transform:translateX(7px)}}
+.seguro{margin-top:22px;text-align:center;font-size:15px;line-height:1.4;text-wrap:balance}
+.cards{width:210px;height:52px;object-fit:cover;object-position:50% 38%;margin:12px auto 0}
+.item b{display:block;font:800 21px/1.15 var(--big)}
+.item span{font-size:15px}
+.item strong{margin-left:auto;flex:none;font:900 clamp(20px,2.2vw,28px)/1 var(--big);white-space:nowrap}
+footer{background:var(--noche);color:#e8dcfa;padding:36px var(--gut) 40px;font-size:14px}
+footer p+p{margin-top:12px}
+footer .in{max-width:900px;text-align:center}
+footer nav{display:flex;justify-content:center;flex-wrap:wrap;gap:4px 24px;margin-top:12px}
+footer nav a{padding:10px 0}
+
+/* Barra superior: el hilo se acorta con las horas del día */
+#top{position:sticky;top:0;z-index:8;height:56px;background:var(--noche);color:#fff;display:flex;align-items:center;justify-content:center;gap:14px;padding:0 14px 5px;text-decoration:none;font-weight:600;font-size:17px;white-space:nowrap}
+#top strong{font:900 22px/1 var(--big);color:var(--agua)}
+#top i{font-style:normal;white-space:pre}
+#top .clock b{flex:none}
+#top .clock{flex:none;display:flex;gap:5px;align-items:center;font:900 21px/1 var(--big)}
+#top .clock b{background:var(--agua);color:var(--noche);border-radius:9px;padding:6px 0;width:38px;text-align:center;font-variant-numeric:tabular-nums}
+#top .clock b:last-child{background:var(--fucsia);color:#fff}
+#top .thread{position:absolute;left:0;bottom:0;height:5px;width:var(--queda,100%);background:repeating-linear-gradient(115deg,var(--fucsia) 0 7px,#ff8fb8 7px 10px);border-radius:0 5px 5px 0}
+#top .thread svg{position:absolute;right:-13px;bottom:-9px;width:26px;height:26px;animation:roll 5s linear infinite}
+@keyframes roll{to{transform:rotate(-360deg)}}
+
+/* Oferta flotante */
+#bar{position:fixed;right:24px;bottom:24px;z-index:9;display:flex;align-items:center;gap:26px;background:var(--noche);color:#fff;border-radius:26px;padding:16px 18px 18px 24px;box-shadow:0 12px 34px #2a124566,0 0 0 3px #fff;transform:translateY(160%);visibility:hidden;transition:transform .4s cubic-bezier(.3,1.3,.5,1),visibility .4s}
+#bar.on:not(.quiet){transform:none;visibility:visible}
+#bar .deal{font-size:74px;color:var(--agua)}
+#bar .was{font-size:13px;margin-top:-.7em}
+#bar .side b{display:none}
+#bar .btn{min-height:56px;padding:10px 26px;font-size:20px;border-radius:15px;box-shadow:0 4px 0 var(--sombra,#8a0f45)}
+#bar .left i{font-style:normal}
+#bar .left{line-height:1.25;font-size:14px;font-weight:600;text-align:center;white-space:nowrap;margin-top:9px;font-variant-numeric:tabular-nums}
+
+/* Notificaciones */
+#toast{position:fixed;left:24px;bottom:24px;z-index:10;width:min(370px,calc(100vw - 24px));display:flex;align-items:center;gap:14px;background:#fff;color:var(--ciruela);border-radius:22px;padding:12px 6px 12px 12px;box-shadow:0 12px 34px #2a124555;transform:translateY(160%);visibility:hidden;transition:transform .4s cubic-bezier(.3,1.3,.5,1),visibility .4s}
+#toast.on{transform:none;visibility:visible}
+#toast img{flex:none;width:58px;height:58px;border-radius:15px;object-fit:cover}
+#toast div{flex:1}
+#toast b{display:block;font:800 18px/1.15 var(--big)}
+#toast span{display:block;font-size:15px;line-height:1.3;margin-top:3px}
+#toast button{flex:none;width:44px;height:44px;border:0;background:none;color:var(--ciruela);font:700 26px/1 var(--big);cursor:pointer}
+.dots{display:none}
+
+@media(max-width:860px){
+  .hero{grid-template-columns:1fr;min-height:0}
+  .hero>div:first-child{padding:22px var(--gut) 34px}
+  .hero h1{padding-top:26px;margin-top:0}
+  .hero .vid{width:min(78vw,360px);margin:4px auto 52px;box-shadow:12px 12px 0 var(--ciruela)}
+  .buy{margin-block:40px 0;justify-content:flex-start;gap:32px}
+  .buy .deal{font-size:130px}
+  .pieces{grid-template-columns:1fr 1fr}
+  .split,.who .in,.offer .in,.end .in{grid-template-columns:1fr}
+  .bonus ul{grid-template-columns:1fr 1fr}
+  .offer .in>div:first-child{order:2;max-width:420px;margin-inline:auto}
+  .offer .deal{font-size:clamp(110px,39vw,280px)}
+  .end .deal{font-size:clamp(130px,38vw,190px)}
+  footer{padding-bottom:110px}
+}
+@media(max-width:900px){#toast{bottom:auto;top:76px;transform:translateY(-160%)}}
+@media(max-width:700px){
+  #top{font-size:14px;gap:9px;justify-content:space-between}
+  #top strong{font-size:18px}
+  #top .say{margin-left:auto}
+  #top .say i{display:none}
+  #top .say span{display:inline-block}
+  #top .say span::first-letter{text-transform:uppercase}
+  #top .clock{font-size:18px;gap:4px}
+  #top .clock b{width:32px;border-radius:8px}
+  .talk h2{text-align:center}
+  .talk .row{--w:min(76vw,310px);display:flex;justify-content:flex-start;gap:0;margin:26px calc(var(--gut)*-1) 0;padding:10px calc((100vw - var(--w))/2) 6px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+  .talk .row::-webkit-scrollbar{display:none}
+  .talk figure{flex:0 0 var(--w);scroll-snap-align:center;scroll-snap-stop:always;text-align:center;transform:scale(.86);opacity:.55;transition:transform .3s,opacity .3s}
+  .talk figure.cur{transform:none;opacity:1}
+  .talk .vid{border-radius:28px;box-shadow:8px 8px 0 var(--ciruela)}
+  .talk figcaption{margin-top:22px;padding-inline:6px}
+  .dots{display:flex;justify-content:center;margin-top:8px}
+  .dots button{width:44px;height:44px;border:0;background:none;padding:0;display:grid;place-items:center;cursor:pointer}
+  .dots button::after{content:"";width:12px;height:12px;border-radius:9px;background:var(--ciruela);opacity:.35;transition:width .25s,opacity .25s}
+  .dots button[aria-current=true]::after{width:32px;opacity:1}
+  #bar{left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));justify-content:space-between;gap:12px;padding:13px 13px 15px 18px;border-radius:22px}
+  #bar .deal{font-size:58px}
+  #bar .btn{min-height:50px;padding:8px 20px;font-size:19px}
+  #bar .left{font-size:13px;margin-top:7px}
+  #toast{left:12px;right:12px;width:auto;bottom:auto;top:72px;transform:translateY(-200%)}
+}
+@media(max-width:400px){#top strong i{display:none}#top{font-size:13px;gap:7px}#top .clock b{width:29px}#top .clock{font-size:16px;gap:3px}#bar .deal{font-size:52px}#bar .btn{padding-inline:12px;white-space:nowrap}}
+@media(max-width:400px){.timer span{width:auto;flex:1;max-width:84px}.timer div{gap:8px}}
+@media(max-width:560px){
+  .buy{flex-direction:column;align-items:stretch;gap:28px}
+  .act .btn,.end .btn{width:100%}
+  .pay-card{border-radius:26px;box-shadow:8px 8px 0 var(--ciruela)}
+  .bonus ul{grid-template-columns:1fr;gap:26px}
+  .offer ul{columns:1}
+  .pieces{gap:14px}
+  .pieces img{border-radius:24px}
+  .safe .in{grid-template-columns:1fr;justify-items:center;text-align:center}
+}
+/* Animación al pasar el cursor (solo con mouse) */
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+  .vid,.vid video,.vid button::before,.pieces img,.who img,.offer .box,.safe img{transition:transform .35s cubic-bezier(.3,1.5,.5,1),box-shadow .35s}
+  .pieces figure:hover img{transform:translateY(-8px) rotate(-2deg) scale(1.03);box-shadow:10px 12px 0 var(--lila)}
+  .pieces figure:nth-child(even):hover img{transform:translateY(-8px) rotate(2deg) scale(1.03);box-shadow:10px 12px 0 var(--agua)}
+  .talk figure:hover .vid:not(.on){transform:translateY(-8px) rotate(-1.5deg);box-shadow:12px 14px 0 var(--ciruela)}
+  .hero .vid:not(.on):hover{transform:translate(-5px,-5px) rotate(-1.5deg);box-shadow:26px 26px 0 var(--ciruela)}
+  .vid:not(.on):hover video{transform:scale(1.06)}
+  .vid:hover button::before{transform:scale(1.18)}
+  .who img:hover{transform:rotate(-1.5deg) scale(1.02);box-shadow:14px 14px 0 var(--lila)}
+  .offer .box:hover{transform:translateY(-14px) rotate(-1.5deg);box-shadow:10px 10px 0 var(--fucsia)}
+  .safe img:hover{transform:rotate(10deg) scale(1.07)}
+}
+@media(prefers-reduced-motion:reduce){.go::after{animation:none}html{scroll-behavior:auto}.btn,#bar,#toast,.talk figure{transition:none}.knit::before,.track,#top svg{animation:none}.track{width:auto}.track ul{flex:1 1 auto;flex-wrap:wrap;gap:28px 0;padding-inline:var(--gut)}.track ul+ul{display:none}}
+</style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1745156613612447');
+fbq('track', 'PageView');
+</script>
+<!-- End Meta Pixel Code -->
+</head>
+<body>
+<noscript><img height="1" width="1" style="display:none" alt=""
+src="https://www.facebook.com/tr?id=1745156613612447&ev=PageView&noscript=1"
+/></noscript>
+
+<a id="top" href="#pago" hidden>
+  <strong></strong><span class="say"></span><span class="clock" role="timer"></span>
+  <span class="thread" aria-hidden="true"><svg viewBox="0 0 26 26"><circle cx="13" cy="13" r="12" fill="#cf1f6b"/><g fill="none" stroke="#ffc2d8" stroke-width="1.6" stroke-linecap="round"><path d="M3 9c6-4 14-4 20 1M2 14c7-4 15-3 21 2M5 20c4-3 11-3 15 0M9 2c-3 7-2 15 2 22M16 2c-2 7-1 15 1 21"/></g></svg></span>
+</a>
+
+<header class="hero">
+  <div>
+    <span class="logo">Punto &amp; Encanto</span>
+    <h1>Teje tu primer amigurumi desde cero</h1>
+    <p class="lead">Taller online con clases cortas, paso a paso. Empiezas por cómo tomar la aguja y terminas creando tus propios muñecos para regalar o vender.</p>
+    <div class="buy">
+        <div class="deal">
+          <p class="sr" data-was hidden>Antes <span data-old></span>, ahora:</p>
+          <div class="price" data-price></div>
+          <div class="side"><p class="was" aria-hidden="true" data-was hidden>Antes<s data-old></s></p><b data-cur aria-hidden="true"></b></div>
+        </div>
+        <div class="act"><a class="btn" href="#oferta">Quiero empezar hoy</a><p>Pago único. Garantía de 7 días.</p></div>
+    </div>
+  </div>
+  <div class="vid" data-video="assets/testimonio2-web.mp4">
+    <video id="loop" src="assets/portada-loop.mp4" poster="assets/testimonio2.jpg" muted loop autoplay playsinline aria-label="Mujer mostrando un dinosaurio azul tejido a crochet"></video>
+    <button type="button"><span>Ver video con sonido</span></button>
+  </div>
+</header>
+<div class="knit" aria-hidden="true"></div>
+
+<main>
+<section class="band nums" aria-label="El taller en cifras">
+  <div class="track"><ul>
+    <li><b>12+</b><span>diseños y técnicas</span></li>
+    <li><b>8</b><span>bonos incluidos</span></li>
+    <li><b>24/7</b><span>acceso de por vida</span></li>
+    <li><b>7</b><span>días de garantía</span></li>
+  </ul></div>
+</section>
+
+<section class="band"><div class="in">
+  <h2>Mira lo que puedes tejer con tus manos</h2>
+  <div class="pieces">
+    <figure><img loading="lazy" src="assets/proyecto-dinosaurio.webp" width="800" height="1000" alt="Dinosaurio azul tejido a crochet con estrellas amarillas"><figcaption>Animalitos tiernos</figcaption></figure>
+    <figure><img loading="lazy" src="assets/proyecto-monstruo.webp" width="800" height="1000" alt="Monstruo turquesa tejido con cabello lila esponjoso"><figcaption>Muñecos con personalidad</figcaption></figure>
+    <figure><img loading="lazy" src="assets/proyecto-bolso.webp" width="800" height="1000" alt="Bolso marrón tejido con dos amigurumis dentro"><figcaption>Accesorios a crochet</figcaption></figure>
+    <figure><img loading="lazy" src="assets/brand-story-alumna-monstruo.webp" width="800" height="930" alt="Mujer sonriente mostrando un amigurumi turquesa a la cámara"><figcaption>Regalos hechos por ti</figcaption></figure>
+  </div>
+  <p class="more">En el curso encuentras osito, medusa, hipopótamo, abejita, patico, muñecas, llaveros y más.</p>
+</div></section>
+
+<section class="band talk" id="testimonios"><div class="in">
+  <h2>Testimonios</h2>
+  <div class="row" id="videos"></div>
+  <div class="dots" id="dots" role="group" aria-label="Elegir testimonio"></div>
+</div></section>
+
+<section class="band plan"><div class="in split">
+  <div>
+    <h2>Una aguja, un hilo y muchas ideas por tejer</h2>
+    <p class="lead">Elige lo que te enamore y téjelo a tu ritmo, desde el celular, la tablet o el computador. Pausas y repites cuando quieras.</p>
+  </div>
+  <div id="mods"></div>
+</div></section>
+
+<section class="band bonus"><div class="in">
+  <div class="top"><h2>8 bonos sin pagar más</h2><p class="lead" style="margin:0;max-width:34ch">Todo esto viene con tu inscripción.</p></div>
+  <ul id="bonos"></ul>
+</div></section>
+
+<section class="band who"><div class="in">
+  <img loading="lazy" src="assets/hero-alumna-bolso.webp" width="900" height="1046" alt="Mujer con chaqueta amarilla y un bolso verde tejido a crochet">
+  <div>
+    <h2>Es para ti si…</h2>
+    <ul data-check="#cf1f6b">
+      <li>Nunca has tejido y quieres que te expliquen desde el principio.</li>
+      <li>Probaste con videos sueltos y las piezas te quedaron desiguales.</li>
+      <li>Quieres un pasatiempo que te relaje y te deje algo bonito en las manos.</li>
+      <li>Te gustaría vender por encargo y no sabes qué precio poner.</li>
+    </ul>
+    <p class="no">Necesitas practicar: el taller te guía paso a paso, pero no garantiza ventas ni ingresos.</p>
+  </div>
+</div></section>
+
+<section class="band offer" id="oferta"><div class="in">
+  <div>
+    <img class="box" loading="lazy" src="assets/curso-crochet-paso-a-paso.webp" width="1086" height="1448" alt="Presentación del curso Crochet paso a paso con sus guías y patrones">
+    <p class="note">Imagen ilustrativa. El taller y los bonos son 100% digitales.</p>
+  </div>
+  <div>
+    <h2>Todo el taller por un solo pago</h2>
+    <div class="deal">
+          <p class="sr" data-was hidden>Antes <span data-old></span>, ahora:</p>
+          <div class="price" data-price></div>
+          <div class="side"><p class="was" aria-hidden="true" data-was hidden>Antes<s data-old></s></p><b data-cur aria-hidden="true"></b></div>
+        </div>
+    <p class="once">Pagas una vez y es tuyo de por vida</p>
+    <ul data-check="#a4ecdc">
+      <li>Clases online paso a paso</li>
+      <li>Más de 12 diseños y técnicas</li>
+      <li>8 bonos incluidos</li>
+      <li>Comunidad VIP para tus dudas</li>
+      <li>Acceso por correo tras el pago</li>
+      <li>Garantía de 7 días</li>
+    </ul>
+    <div class="timer" role="timer" hidden><p></p><div></div></div>
+    <a class="btn" data-pay href="#pago">Quiero mi taller ahora</a>
+    <div class="pay"><img loading="lazy" src="assets/tarjetas-credito-logos.png" width="556" height="168" alt="Visa, Mastercard, American Express y Diners Club"><span>Pago seguro procesado por Hotmart</span></div>
+  </div>
+</div></section>
+
+<section class="band safe"><div class="in">
+  <img loading="lazy" src="assets/garantia-7-dias-1-1-1.webp" width="426" height="426" alt="Sello de garantía de 7 días">
+  <div>
+    <h2>Pruébalo 7 días. Si no te gusta, te devolvemos tu dinero</h2>
+    <p class="lead">Entra, mira las clases y teje. Si no es lo que esperabas, pide el reembolso dentro de los 7 días posteriores a tu compra.</p>
+  </div>
+</div></section>
+
+<section class="band faq"><div class="in split">
+  <div><h2>Preguntas frecuentes</h2>
+    <p class="lead" id="wa" hidden>¿Tienes otra duda? <a target="_blank" rel="noopener">Escríbenos por WhatsApp</a>.</p></div>
+  <div id="faq"></div>
+</div></section>
+
+<section class="band end" id="pago"><div class="in">
+  <div>
+    <h2>Tu primer muñeco empieza con una cadena</h2>
+    <p class="lead">Entra hoy y teje tus primeros puntos esta misma semana.</p>
+    <div class="deal">
+          <p class="sr" data-was hidden>Antes <span data-old></span>, ahora:</p>
+          <div class="price" data-price></div>
+          <div class="side"><p class="was" aria-hidden="true" data-was hidden>Antes<s data-old></s></p><b data-cur aria-hidden="true"></b></div>
+        </div>
+    <div class="timer" role="timer" hidden><p></p><div></div></div>
+    <ul class="inc" data-check="#cf1f6b">
+      <li>Taller completo y 8 bonos</li>
+      <li>Acceso de por vida, en tu correo</li>
+      <li>7 días para pedir tu reembolso</li>
+    </ul>
+  </div>
+  <div class="pay-card">
+    <img class="foto" loading="lazy" src="assets/curso-crochet-paso-a-paso.webp" width="1086" height="1448" alt="Material del taller de amigurumis">
+    <div class="item"><div><b>Taller de amigurumis</b><span>Con 8 bonos incluidos</span></div><strong data-short></strong></div>
+    <a class="btn go" data-pay href="#pago">Comprar ahora</a>
+    <p class="seguro">Pagas en la página segura de Hotmart y recibes el acceso en tu correo.</p>
+    <img class="cards" loading="lazy" src="assets/tarjetas-credito-logos.png" width="556" height="168" alt="Visa, Mastercard, American Express y Diners Club">
+  </div>
+</div></section>
+</main>
+
+<footer><div class="in">
+  <p><strong>Punto &amp; Encanto</strong>, taller online de amigurumis.</p>
+  <p>Los resultados dependen de la práctica y dedicación de cada persona. Este sitio no pertenece a Meta ni a Hotmart, y no está avalado por ellos. Hotmart procesa el pago.</p>
+  <nav id="legal" aria-label="Legal"></nav>
+</div></footer>
+
+<div id="bar" role="region" aria-label="Oferta">
+  <div class="deal">
+    <p class="sr" data-was hidden>Antes <span data-old></span>, ahora:</p>
+    <div class="price" data-price></div>
+    <div class="side"><p class="was" aria-hidden="true" data-was hidden>Antes<s data-old></s></p><b data-cur aria-hidden="true"></b></div>
+  </div>
+  <div><a class="btn" data-pay href="#pago">Lo quiero</a><p class="left" hidden></p></div>
+</div>
+<div id="toast"><img alt="" width="58" height="58" src="assets/proyecto-dinosaurio.webp"><div role="status"><b></b><span></span></div><button type="button" aria-label="Cerrar notificaciones">×</button></div>
+
+<script src="config.js"></script>
+<script>
+{
+const C = window.CONFIG || {}, $ = s => document.querySelector(s), $$ = s => document.querySelectorAll(s);
+
+const mods = [
+  ["Tus primeras puntadas","Aguja, hilo y calma. Se empieza por lo más sencillo, aunque nunca hayas tejido.",["Tejido cuadrado","Tejido redondo","Llavero amigurumi"]],
+  ["Animalitos que enamoran","De esos que terminas y ya sabes a quién se los quieres regalar.",["Osito dormilón e hipopótamo","Abejita y patico con sombrero","Medusa"]],
+  ["Muñecas y regalos con historia","Piezas tiernas para un bebé, una amiga o para ti.",["Muñeca estilo Funko Pop","Girasol reversible que se vuelve muñeca","Manta de apego"]],
+  ["Navidad hecha a mano","Adornos tejidos por ti para sacar cada diciembre.",["Pesebre amigurumi","Papá Noel","Individual navideño"]],
+  ["Crochet para usar","Porque el crochet también se lleva puesto.",["Crop top","Bandana","Calcetín"]]
+];
+const bonos = [
+  ["Más de 100 patrones","De amigurumis top, para seguir tejiendo."],
+  ["Lectura de patrones y diagramas","Clase online de lectura de patrones y diagramas lineales y circulares."],
+  ["Lectura de abreviaturas","Clase online para entender los patrones escritos."],
+  ["Cuadro decorativo","Clase online para crear un cuadro decorativo para amigurumi."],
+  ["Marketing digital","Clase online de marketing digital."],
+  ["Patrón de Harry Potter","El patrón para tejer el personaje."],
+  ["Comunidad de crocheteras","Comparte tus proyectos y resuelve tus dudas."],
+  ["Precio de tus amigurumis","Clase práctica para establecer el precio final de tus piezas."]
+];
+const faq = [
+  ["¿Cómo accederé al curso?","Después de la confirmación del pago recibirás el acceso al curso en tu correo electrónico."],
+  ["¿Tengo garantía?","Sí. Tienes 7 días para probarlo y, si no cumple con tus expectativas, se te devuelve el dinero sin preguntar."],
+  ["No tengo experiencia en crochet, ¿puedo participar?","Por supuesto. En el curso se enseñan desde cero todos los proyectos."],
+  ["¿Cuánto tiempo tendré acceso al curso?","Tendrás acceso de por vida, las 24 horas, los 7 días de la semana."],
+  ["No tengo computador. ¿Puedo ver el contenido desde el celular?","Sí, puedes ver el programa desde cualquier celular, tablet o Smart TV."],
+  ["¿Cuál es el valor en la moneda de mi país?","Al dar clic en el botón de compra vas a la página de pago. Allí podrás ver el valor del programa en tu moneda local."],
+  ["¿Cómo se van a resolver mis dudas?","Tendrás acceso a la comunidad de alumnas VIP, donde podrás enviar tus avances y preguntas."]
+];
+$("#mods").innerHTML = mods.map(([t,p,l],i)=>`<details${i?"":" open"}><summary>${t}</summary><p>${p}</p><ul>${l.map(x=>`<li>${x}</li>`).join("")}</ul></details>`).join("");
+$("#bonos").innerHTML = bonos.map(([t,p])=>`<li><h3>${t}</h3><p>${p}</p></li>`).join("");
+$("#faq").innerHTML = faq.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join("");
+$$("[data-check]").forEach(u=>u.querySelectorAll("li").forEach(li=>li.insertAdjacentHTML("afterbegin",
+  `<svg viewBox="0 0 24 24" fill="none" stroke="${u.dataset.check}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg>`)));
+
+// Carrusel: se repite hasta llenar pantallas anchas y las copias no las lee el lector de pantalla
+const track = $(".track"), base = track.firstElementChild;
+for (let i=0;i<3;i++) { const c = base.cloneNode(true); c.setAttribute("aria-hidden","true"); track.append(c); }
+
+// Testimonios
+const videos = [
+  ["testimonio1","Empezó sin saber tejer","Mujer mostrando su primer amigurumi, un extraterrestre verde"],
+  ["testimonio2","Aprendió la base y dejó de frustrarse","Manos tejiendo a crochet con hilo azul"],
+  ["testimonio3","De afición a proyecto propio","Mujer con camiseta azul mostrando un dinosaurio tejido"]
+];
+$("#videos").innerHTML = videos.map(([f,t,a])=>`<figure><div class="vid" data-video="assets/${f}-web.mp4"><video src="assets/${f}-clip.mp4" poster="assets/${f}-clip.jpg" preload="none" muted loop playsinline aria-label="${a}"></video><button type="button" aria-label="Reproducir: ${t}"><span>Ver con sonido</span></button></div><figcaption>${t}</figcaption></figure>`).join("");
+// En celular: el video del centro resalta y los puntos indican la posición
+const row = $("#videos"), cards = [...row.children];
+$("#dots").innerHTML = videos.map((v,i)=>`<button type="button" aria-label="Testimonio ${i+1}"></button>`).join("");
+const dots = [...$("#dots").children];
+const mark = () => {
+  const c = row.scrollLeft + row.clientWidth/2, d = cards.map(f=>Math.abs(f.offsetLeft-row.offsetLeft+f.offsetWidth/2-c)), n = d.indexOf(Math.min(...d));
+  cards.forEach((f,i)=>{
+    f.classList.toggle("cur",i===n); dots[i].setAttribute("aria-current",i===n);
+    if (i!==n && row.scrollWidth>row.clientWidth && f.querySelector(".on")) f.querySelector("video").pause();
+  });
+};
+dots.forEach((b,i)=>b.onclick=()=>row.scrollTo({left:cards[i].offsetLeft-cards[0].offsetLeft,behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"}));
+row.addEventListener("scroll",mark,{passive:true}); addEventListener("resize",mark); mark();
+
+$$(".vid").forEach(b=>{
+  const v = b.querySelector("video");
+  b.querySelector("button").onclick = () => {
+    b.classList.add("on");
+    Object.assign(v,{src:b.dataset.video,muted:false,loop:false,controls:true});
+    v.play().catch(()=>{}); v.focus();
+  };
+  // Al sonar uno, se pausan los demás
+  ["play","pause","ended"].forEach(e=>v.addEventListener(e,()=>$("#bar").classList.toggle("quiet",[...$$(".vid.on video")].some(o=>!o.paused))));
+  v.addEventListener("play",()=>{ if (!v.muted) $$(".vid.on video").forEach(o=>o!==v&&o.pause()); });
+});
+// Los clips sin sonido se mueven solo mientras se ven en pantalla
+if (matchMedia("(prefers-reduced-motion:reduce)").matches) { $("#loop").autoplay = false; $("#loop").pause(); }
+else {
+  const clips = new IntersectionObserver(es=>es.forEach(({target:b,isIntersecting:ve})=>{
+    if (b.classList.contains("on")) return;
+    const v = b.querySelector("video");
+    v.muted = true;
+    ve ? v.play().catch(()=>{}) : v.pause();
+  }),{threshold:.25});
+  $$(".vid").forEach(b=>clips.observe(b));
+}
+
+// Precio
+const el = (t,x) => Object.assign(document.createElement(t),{textContent:x});
+// "29,99" se separa: el 29 va gigante y ",99" pequeño al lado
+const [, entero, centavos] = /^(.*?)([.,]\d{2})?$/.exec(C.precio||"");
+$$("[data-price]").forEach(p=>p.append(el("small",C.simbolo||""),el("span",entero),el("i",(centavos||"")+" "+(C.moneda||""))));
+if (centavos) $$(".side b").forEach(b=>{ const c = el("div",""); c.className = "cent"; c.setAttribute("aria-hidden","true"); b.replaceWith(c); c.append(el("span",centavos),b); });
+$$("[data-short]").forEach(p=>p.textContent=`${C.simbolo||""}${C.precio||""} ${C.moneda||""}`);
+$$("[data-cur]").forEach(p=>p.textContent=C.moneda||"");
+if (C.precioAntes) { $$("[data-old]").forEach(p=>p.textContent=`${C.simbolo||""}${C.precioAntes}`); $$("[data-was]").forEach(p=>p.hidden=false); }
+
+// Los botones de compra llevan a Hotmart y conservan la campaña de origen (src y sck)
+if (C.hotmartUrl) {
+  const u = new URL(C.hotmartUrl), q = new URLSearchParams(location.search);
+  q.forEach((v,k)=>{ if (/^(utm_|src$|sck$)/.test(k) && !u.searchParams.has(k)) u.searchParams.set(k,v); });
+  if (q.get("utm_source") && !u.searchParams.has("src")) u.searchParams.set("src",q.get("utm_source"));
+  if (q.get("utm_campaign") && !u.searchParams.has("sck")) u.searchParams.set("sck",q.get("utm_campaign"));
+  $$("[data-pay]").forEach(a=>a.href=u.href);
+}
+
+// Contador: solo con una fecha real; al llegar a cero se oculta
+// Con contadorDiario cuenta hasta la medianoche del país de quien visita y vuelve a empezar solo
+const fin = Date.parse(C.finOferta), fija = fin > Date.now(), diario = !C.finOferta && C.contadorDiario;
+if (fija || diario) {
+  const z = n => String(n).padStart(2,"0"), top = $("#top");
+  const cajas = [...$$(".timer")].map(t=>{
+    t.querySelector("p").textContent = fija ? "La oferta termina en" : "La oferta de hoy acaba en";
+    return [...(fija?["días"]:[]),"horas","min","seg"].map(n=>{ const b = el("b","00"), s = document.createElement("span"); s.append(b,n); t.lastElementChild.append(s); return b; });
+  });
+  top.querySelector("strong").append(`Hoy ${C.simbolo||""}${C.precio||""}`,el("i",` ${C.moneda||""}`));
+  top.querySelector(".say").append(el("i",fija ? "La oferta " : "La oferta de hoy "),el("span",fija ? "termina en" : "acaba en"));
+  const reloj = (fija?["d","h","m","s"]:["h","m","s"]).map(()=>el("b","00"));
+  top.querySelector(".clock").append(...reloj); cajas.push(reloj);
+  if (fija) top.querySelector(".thread").hidden = true;
+  const tick = () => {
+    const meta = fija ? fin : new Date().setHours(24,0,0,0), s = Math.max(0,Math.ceil((meta-Date.now())/1000));
+    const v = fija ? [Math.floor(s/86400),z(Math.floor(s/3600)%24),z(Math.floor(s/60)%60),z(s%60)] : [z(Math.floor(s/3600)),z(Math.floor(s/60)%60),z(s%60)];
+    cajas.forEach(c=>c.forEach((b,i)=>b.textContent=v[i]));
+    if (!fija) top.style.setProperty("--queda",`${Math.max(2,Math.min(97,s/864))}%`);
+    $$(".timer").forEach(t=>t.hidden=s<=0); top.hidden = s <= 0;
+    if (fija && s<=0) clearInterval(id);
+  };
+  const id = setInterval(tick,1000); tick();
+}
+
+if (C.whatsapp) { $("#wa a").href = `https://wa.me/${C.whatsapp.replace(/\D/g,"")}?text=${encodeURIComponent(C.whatsappMensaje||"")}`; $("#wa").hidden = false; }
+[["Privacidad",C.privacidadUrl],["Términos",C.terminosUrl]].forEach(([t,h])=>{ if (h) $("#legal").append(Object.assign(el("a",t),{href:h})); });
+
+const cupos = Number(C.cuposDisponibles) || 0;
+if (cupos) { $("#bar .left").textContent = cupos===1 ? "Queda 1 cupo" : `Quedan ${cupos} cupos`; $("#bar .left").hidden = false; }
+
+// Notificaciones: primero ventas y cupos reales de config.js, luego datos del taller
+const hace = f => { const m = Math.round((Date.now()-f)/60000), p = (n,a,b) => `hace ${n} ${n===1?a:b}`;
+  return m<2 ? "hace un momento" : m<60 ? p(m,"minuto","minutos") : m<1440 ? p(Math.floor(m/60),"hora","horas") : p(Math.floor(m/1440),"día","días"); };
+const precio = `${C.simbolo||""}${C.precio||""} ${C.moneda||""}`;
+const avisos = [
+  ...(C.ventas||[]).map(v=>({...v,f:Date.parse(v.fecha)})).filter(v=>v.f<=Date.now() && Date.now()-v.f<30*864e5)
+    .map(v=>["proyecto-monstruo",`${v.nombre}${v.ciudad?`, de ${v.ciudad}`:""}`,`Compró el taller ${hace(v.f)}`]),
+  cupos && ["proyecto-bolso",cupos===1?"Queda 1 cupo":`Quedan ${cupos} cupos`,"Asegura el tuyo antes de que se agoten."],
+  C.precioAntes && ["proyecto-dinosaurio",`Hoy por ${precio}`,`Antes ${C.simbolo||""}${C.precioAntes}. Un solo pago.`],
+  ["proyecto-monstruo","8 bonos incluidos","Vienen con tu inscripción, sin pagar más."],
+  ["proyecto-bolso","7 días de garantía","Si no te gusta, te devolvemos tu dinero."]
+].filter(Boolean);
+const toast = $("#toast"); let turno = 0, enPago = false, cerrado = false;
+const ocupado = () => enPago || document.hidden || [...$$(".vid.on video")].some(v=>!v.paused);
+const avisar = () => {
+  if (cerrado || turno >= avisos.length) return;
+  if (ocupado()) return setTimeout(avisar,4000);
+  const [img,t,x] = avisos[turno++];
+  toast.querySelector("img").src = `assets/${img}.webp`;
+  toast.querySelector("b").textContent = t; toast.querySelector("span").textContent = x;
+  toast.classList.add("on");
+  setTimeout(()=>{ toast.classList.remove("on"); setTimeout(avisar,14000); },6000);
+};
+toast.querySelector("button").onclick = () => { cerrado = true; toast.classList.remove("on"); };
+setTimeout(avisar,7000);
+new IntersectionObserver(([e])=>{ enPago = e.isIntersecting; if (enPago) toast.classList.remove("on"); }).observe($("#pago"));
+
+// La barra de compra aparece al pasar la portada y se oculta en la oferta
+const seen = new Map(), io = new IntersectionObserver(es=>{ es.forEach(e=>seen.set(e.target,e.isIntersecting)); $("#bar").classList.toggle("on",![...seen.values()].some(Boolean)); });
+[".buy","#oferta",".end"].forEach(s=>io.observe($(s)));
+}
+</script>
+</body>
+</html>
